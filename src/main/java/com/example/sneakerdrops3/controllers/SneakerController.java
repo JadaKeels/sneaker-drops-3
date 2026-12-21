@@ -1,6 +1,5 @@
 package com.example.sneakerdrops3.controllers;
 
-
 import com.example.sneakerdrops3.models.Sneaker;
 import com.example.sneakerdrops3.service.SneakerService;
 
