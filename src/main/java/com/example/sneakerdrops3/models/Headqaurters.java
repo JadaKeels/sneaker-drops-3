@@ -1,7 +1,5 @@
 package com.example.sneakerdrops3.models;
 
-package com.example.sneakerdrops3.models;
-
 public class Headquarters {
 
     private int headquartersId;
@@ -9,9 +7,11 @@ public class Headquarters {
     private String state;
     private String country;
 
+    // Default constructor
     public Headquarters() {
     }
 
+    // Parameterized constructor
     public Headquarters(int headquartersId,
                         String city,
                         String state,
@@ -22,6 +22,8 @@ public class Headquarters {
         this.state = state;
         this.country = country;
     }
+
+    // Getters and Setters
 
     public int getHeadquartersId() {
         return headquartersId;
